@@ -1,1 +1,4 @@
-hay,i am ingesting the data in this file
+hay,i am ingesting the data in this file.
+subh here.i am studying git bash.
+i love git 
+
