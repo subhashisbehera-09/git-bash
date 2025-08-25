@@ -2,7 +2,7 @@
 hay,i am ingesting the data in this file
 
 subh here.i am studying git bash.
-i love git 
+i like git 
 
 i am ingesting more data
 
