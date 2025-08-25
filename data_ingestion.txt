@@ -1,2 +1,8 @@
+
 hay,i am ingesting the data in this file
-Master here bro....
+
+subh here.i am studying git bash.
+i love git 
+
+i am ingesting more data
+
