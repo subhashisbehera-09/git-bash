@@ -1,5 +1,5 @@
 
-hay,i am ingesting the data in this file
+hay,i am not  ingesting the data in this file bug is fixed 
 
 subh here.i am studying git bash.
 i am ingesting the data 
